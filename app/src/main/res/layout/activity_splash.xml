@@ -28,16 +28,16 @@
             android:background="@drawable/glass_card"
             android:elevation="16dp"
             android:layout_marginBottom="20sp"
-            android:padding="28dp">
+            android:padding="sp">
 
             <ImageView
                 android:id="@+id/appLogo"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:src="@drawable/lc_logo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/lcf_logo"
                 android:scaleType="fitCenter"
-                android:layout_marginBottom="0dp"
-                android:contentDescription="Lc logo" />
+                android:layout_marginBottom="dp"
+                android:contentDescription="Lcf logo" />
         </FrameLayout>
 
         <!-- App Name -->
